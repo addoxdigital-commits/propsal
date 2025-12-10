@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Strategy | Lumi Dental x Addox</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        addox: {
+                            500: '#FF8C00', // Orange
+                            600: '#F05A28',
+                        },
+                        lumi: {
+                            50: '#F0F9FF',
+                            100: '#E0F2FE',
+                            500: '#0EA5E9', // Dental Blue
+                            900: '#0C4A6E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0C4A6E 0%, #0EA5E9 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Number Badge Styling */
+        .step-number {
+            font-family: 'Playfair Display', serif;
+            position: absolute;
+            top: -10px;
+            right: 20px;
+            font-size: 3rem;
+            opacity: 0.1;
+            font-weight: 700;
+            color: #000;
+        }
+        @media (min-width: 768px) {
+            .step-number {
+                top: -20px;
+                font-size: 4rem;
+            }
+        }
+        
+        /* Video Card Container */
+        .video-card {
+            border-radius: 12px;
+            background: #fff;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar / Logo Area -->
+    <nav class="absolute top-0 w-full z-50 p-4 md:p-6 flex flex-col md:flex-row justify-between items-center gap-4">
+        <!-- PERMANENT SVG LOGO (No Image Files Needed) -->
+        <div class="bg-white/95 backdrop-blur-md px-5 py-2 rounded-2xl shadow-sm border border-white flex items-center">
+            <svg height="45" viewBox="0 0 210 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style="stop-color:#FFC580;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                
+                <!-- The "Link/CD" Icon: Two interlocking shapes -->
+                <g transform="translate(0, 10)">
+                    <!-- Left Link Shape -->
+                    <path d="M15 10C8 10 2 16 2 24V26C2 34 8 40 15 40H28V30H15C12 30 10 28 10 26V24C10 22 12 20 15 20H28V10H15Z" fill="url(#logoGradient)"/>
+                    <!-- Right Link Shape -->
+                    <path d="M45 10H32V20H45C48 20 50 22 50 24V26C50 28 48 30 45 30H32V40H45C52 40 58 34 58 26V24C58 16 52 10 45 10Z" fill="url(#logoGradient)"/>
+                    <!-- Center Connect -->
+                    <rect x="25" y="18" width="10" height="14" fill="url(#logoGradient)" opacity="0.8"/>
+                </g>
+
+                <!-- Text: addox (Bold rounded) -->
+                <text x="70" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="30" fill="#000" letter-spacing="-0.02em">addox</text>
+                
+                <!-- Text: digital (Regular) -->
+                <text x="160" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="30" fill="#000" letter-spacing="-0.02em">digital</text>
+                
+                <!-- Orange Dots on 'i's -->
+                <circle cx="178" cy="26" r="3" fill="#FF8C00" />
+                <circle cx="199" cy="26" r="3" fill="#F05A28" />
+            </svg>
+        </div>
+        
+        <div class="bg-lumi-900 text-white px-4 py-2 rounded-full text-xs font-semibold tracking-wider uppercase shadow-md">
+            Client: Lumi Dental
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-16 md:pt-40 md:pb-20 px-4 overflow-hidden bg-lumi-50">
+        <!-- Abstract Background Shapes -->
+        <div class="absolute top-0 right-0 w-full md:w-1/2 h-full bg-gradient-to-bl from-lumi-100 to-transparent rounded-bl-[50px] md:rounded-bl-[100px] opacity-60"></div>
+        
+        <div class="max-w-6xl mx-auto relative z-10 text-center md:text-left">
+            <p class="text-addox-600 font-bold tracking-widest uppercase mb-4 text-xs md:text-sm">Strategic Roadmap</p>
+            <h1 class="text-4xl md:text-7xl font-serif font-bold text-gray-900 mb-6 leading-tight">
+                A Simple Plan for<br>
+                <span class="gradient-text">Big Growth.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-2xl leading-relaxed mx-auto md:mx-0">
+                This two-part strategy is designed to first create buzz and trust before you open, and then focus on bringing in a steady stream of patients after launch. Our goal is to make Lumi Dental the number one choice for dental care in Perinthalmanna.
+            </p>
+        </div>
+    </header>
+
+    <!-- Phase 1: Pre-Launch -->
+    <section class="py-16 md:py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex items-center gap-4 mb-8 md:mb-12 justify-center md:justify-start">
+                <div class="bg-addox-500 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center font-serif text-xl md:text-2xl font-bold shadow-lg shadow-addox-500/30">1</div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-serif font-bold text-gray-900">Pre-Launch Strategy</h2>
+                    <p class="text-gray-500 text-xs md:text-sm uppercase tracking-wide">Goal: Awareness, Hype & Trust</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Step 1 -->
+                <div class="glass-card bg-white p-6 md:p-8 rounded-3xl relative overflow-hidden">
+                    <span class="step-number">01</span>
+                    <i class="fas fa-users text-2xl md:text-3xl text-lumi-500 mb-4"></i>
+                    <h3 class="text-lg md:text-xl font-bold mb-2 md:mb-3">Buyer Persona</h3>
+                    <p class="text-gray-600 text-sm">Identifying the ideal customer profile to tailor communication perfectly.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="glass-card bg-white p-6 md:p-8 rounded-3xl relative overflow-hidden">
+                    <span class="step-number">02</span>
+                    <i class="fas fa-fingerprint text-2xl md:text-3xl text-lumi-500 mb-4"></i>
+                    <h3 class="text-lg md:text-xl font-bold mb-2 md:mb-3">Brand Messaging</h3>
+                    <p class="text-gray-600 text-sm">Developing one strong, unified message that resonates across all marketing channels.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="glass-card bg-white p-6 md:p-8 rounded-3xl relative overflow-hidden">
+                    <span class="step-number">03</span>
+                    <i class="fas fa-layer-group text-2xl md:text-3xl text-lumi-500 mb-4"></i>
+                    <h3 class="text-lg md:text-xl font-bold mb-2 md:mb-3">22 Content Categories</h3>
+                    <p class="text-gray-600 text-sm">Generating diverse content so the brand looks fresh, unique, and never repetitive.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="glass-card bg-white p-6 md:p-8 rounded-3xl relative overflow-hidden">
+                    <span class="step-number">04</span>
+                    <i class="fas fa-handshake text-2xl md:text-3xl text-lumi-500 mb-4"></i>
+                    <h3 class="text-lg md:text-xl font-bold mb-2 md:mb-3">Influencer Collabs</h3>
+                    <p class="text-gray-600 text-sm">Partnering with local Perinthalmanna influencers to skyrocket reach instantly.</p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="glass-card bg-white p-6 md:p-8 rounded-3xl relative overflow-hidden border-2 border-addox-500/20">
+                    <span class="step-number">05</span>
+                    <i class="fas fa-map-marked-alt text-2xl md:text-3xl text-addox-500 mb-4"></i>
+                    <h3 class="text-lg md:text-xl font-bold mb-2 md:mb-3">Google Dominance</h3>
+                    <p class="text-gray-600 text-sm">Optimizing Google Business Profile (GBP) to rank #1 on Search & Maps.</p>
+                </div>
+                 <!-- Step 6 -->
+                 <div class="glass-card bg-white p-6 md:p-8 rounded-3xl relative overflow-hidden">
+                    <span class="step-number">06</span>
+                    <i class="fas fa-rocket text-2xl md:text-3xl text-lumi-500 mb-4"></i>
+                    <h3 class="text-lg md:text-xl font-bold mb-2 md:mb-3">Opening Day Hype</h3>
+                    <p class="text-gray-600 text-sm">Driving traffic towards the launch with exciting offers and paid promotions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phase 2: Post-Launch -->
+    <section class="py-16 md:py-20 px-4 bg-gray-900 text-white relative overflow-hidden rounded-t-[30px] md:rounded-t-[50px]">
+        <!-- Background Glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-4xl bg-lumi-900 opacity-50 blur-[100px]"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="flex items-center gap-4 mb-12 justify-center md:justify-start">
+                <div class="bg-white text-gray-900 w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center font-serif text-xl md:text-2xl font-bold">2</div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-serif font-bold text-white">Post-Launch Strategy</h2>
+                    <p class="text-gray-400 text-xs md:text-sm uppercase tracking-wide">Goal: Footfall & Positioning</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                <div class="bg-white/10 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/10 hover:bg-white/15 transition-all">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-addox-500 p-2 md:p-3 rounded-xl text-white shrink-0">
+                            <i class="fas fa-ad"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2">Aggressive Paid Ads</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">Focus mainly on performance marketing to drive immediate bookings, enquiries, and sales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/10 hover:bg-white/15 transition-all">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-lumi-500 p-2 md:p-3 rounded-xl text-white shrink-0">
+                            <i class="fas fa-sync"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2">Consistency & Recall</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">Regular high-quality content posting to build long-term trust and brand recall in the community.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/10 hover:bg-white/15 transition-all">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-purple-500 p-2 md:p-3 rounded-xl text-white shrink-0">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2">Influencer & Reviews</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">Ongoing collaborations and review management to maintain social proof.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/10 hover:bg-white/15 transition-all">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-green-500 p-2 md:p-3 rounded-xl text-white shrink-0">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold mb-2">Conversion Focus</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed">Optimizing every touchpoint to convert viewers into walk-in patients.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Inspiration -->
+    <section class="py-16 md:py-20 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12 md:mb-16">
+                <span class="text-addox-600 font-bold tracking-widest uppercase text-xs md:text-sm">Visual Direction</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mt-2">Content That Converts</h2>
+            </div>
+
+            <!-- Grid for Iframe Embeds (Fixed Permissions) -->
+            <div class="flex flex-wrap gap-8 justify-center items-center">
+                
+                <!-- Embed 1: KMT Tiles -->
+                <div class="relative w-full max-w-[350px] mx-auto h-[630px]">
+                    <div class="video-card">
+                        <!-- Added 'allow' attributes for playback permission -->
+                        <iframe 
+                            src="https://www.instagram.com/reel/DRt34iPiV3H/embed" 
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                            allowtransparency="true"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Embed 2: Hakkeem Vaidyar -->
+                <div class="relative w-full max-w-[350px] mx-auto h-[630px]">
+                    <div class="video-card">
+                        <iframe 
+                            src="https://www.instagram.com/reel/DHVwikSxwlm/embed" 
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                            allowtransparency="true"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Embed 3: Raees Addox -->
+                <div class="relative w-full max-w-[350px] mx-auto h-[630px]">
+                    <div class="video-card">
+                        <iframe 
+                            src="https://www.instagram.com/p/DR4WkG8lBHK/embed" 
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                            allowtransparency="true"
+                        ></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="text-xl md:text-2xl font-serif font-bold text-gray-800 mb-2">Ready to make Lumi Dental a household name?</h3>
+            <p class="text-sm md:text-base text-gray-500 mb-8">Strategy crafted by Addox Digital.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6 mb-12">
+                <!-- Website Link -->
+                 <a href="https://addox.in" target="_blank" class="w-full md:w-auto flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-addox-500 hover:text-white transition-all duration-300 group border border-gray-200 shadow-sm">
+                    <i class="fas fa-globe text-addox-500 group-hover:text-white"></i>
+                    <span class="font-semibold">addox.in</span>
+                </a>
+
+                <!-- Instagram Link -->
+                <a href="https://www.instagram.com/addoxdigital?igsh=MXFncTBtdnp4M3Z6OQ%3D%3D&utm_source=qr" target="_blank" class="w-full md:w-auto flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-addox-500 hover:text-white transition-all duration-300 group border border-gray-200 shadow-sm">
+                    <i class="fab fa-instagram text-addox-500 group-hover:text-white"></i>
+                    <span class="font-semibold">@addoxdigital</span>
+                </a>
+            </div>
+
+            <p class="text-xs text-gray-400">&copy; 2024 Addox Digital. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
